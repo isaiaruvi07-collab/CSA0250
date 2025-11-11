@@ -1,0 +1,68 @@
+use sqldata;
+CREATE TABLE STUDENT1(
+RegNo bigint,
+Name VARCHAR(15),
+gender CHAR(1),
+DOB DATE,
+MobileNo bigint,
+City VARCHAR(15)
+);
+
+insert into STUDENT1 (RegNo, Name, gender, DOB, MobileNo, City)
+values (121, 'melina crispy', 'F', '2008-05-14', 4685685657, 'Chennai');
+
+select * from STUDENT1;
+
+
+USE sqldata;
+CREATE TABLE FACULTY1 (
+FacNo VARCHAR(4),
+FacName VARCHAR(15),
+Gender CHAR(1),
+DOB VARCHAR(12),
+DOJ VARCHAR(12),
+
+MobileNo BIGINT
+);
+
+
+INSERT INTO FACULTY1 (FacNo, FacName, Gender, DOB, DOJ, MobileNo)
+VALUES ('6384', 'ram', 'M', '1980-03-15', '2010-06-20', 6374653210);
+
+select * from FACULTY1;
+
+
+use sqldata;
+CREATE TABLE COURSE1 (
+CourseNo VARCHAR(3),
+CourseDesc VARCHAR(14),
+CourseType CHAR(1),
+SemNo CHAR(1),
+HallNo VARCHAR(4),
+FacNo VARCHAR(4)
+);
+
+INSERT INTO COURSE1 (CourseNO, CourseDesc, CourseType, SemNo, HallNo, FacNo)
+VALUES ('543', 'DBMS', 'S', '2', '7634', '3304');
+
+Select * from COURSE1;
+
+
+use sqldata;
+CREATE TABLE DEPARTMENT1 (
+DeptNo VARCHAR(4),
+DeptName VARCHAR(15),
+DeptHead VARCHAR(4)
+);
+
+INSERT INTO DEPARTMENT1 (DeptNo, DeptName, DeptHead)
+VALUES ('4567', 'CYBERSECURITY', 'RAJU');
+
+Select * from department1;
+
+
+use sqldata;
+ALTER TABLE FACULTY
+ADD Dept VARCHAR(10);
+
+SELECT * FROM FACULTY;
